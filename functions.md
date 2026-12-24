@@ -8,7 +8,7 @@
 
 # Overall output
 ```
-==Errors in AINB reports===
+==Errors in AINB reports==
 <output from Checks and output>
 ```
 
